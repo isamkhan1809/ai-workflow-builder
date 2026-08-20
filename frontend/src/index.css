@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: #0f0f1a;
+  color: #e2e8f0;
+  font-family: 'Inter', system-ui, sans-serif;
+  overflow: hidden;
+}
+
+.react-flow__background {
+  background: #0f0f1a;
+}
+
+.react-flow__edge-path {
+  stroke: #6366f1;
+  stroke-width: 2;
+}
+
+.react-flow__handle {
+  width: 10px !important;
+  height: 10px !important;
+  border-radius: 50% !important;
+  border: 2px solid #6366f1 !important;
+  background: #1a1a2e !important;
+}
+
+.react-flow__handle:hover {
+  background: #6366f1 !important;
+}
+
+.react-flow__controls {
+  background: #1a1a2e;
+  border: 1px solid #2a2a4a;
+  border-radius: 8px;
+}
+
+.react-flow__controls-button {
+  background: #1a1a2e;
+  border-bottom: 1px solid #2a2a4a;
+  color: #94a3b8;
+}
+
+.react-flow__controls-button:hover {
+  background: #2a2a4a;
+}
+
+.react-flow__minimap {
+  background: #1a1a2e;
+  border: 1px solid #2a2a4a;
+  border-radius: 8px;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: #1a1a2e; }
+::-webkit-scrollbar-thumb { background: #2a2a4a; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #6366f1; }
+
+/* Drag ghost */
+.node-drag-ghost {
+  pointer-events: none;
+  opacity: 0.7;
+}

@@ -29,14 +29,14 @@ Each node is fully configurable through a sidebar panel. Outputs wire directly i
 ## Architecture
 
 ```
-┌─────────────────────────────────────────────────┐
+┌──────────────────────────────────────────────────┐
 │                   Browser                        │
 │  NodePanel ──► ReactFlow Canvas ──► Config Panel │
-│                     │                            │
+│                      │                           │
 │              ExecutionLog (SSE)                  │
-└──────────────────────┬──────────────────────────┘
+└──────────────────────┬───────────────────────────┘
                        │ HTTP + SSE
-┌──────────────────────▼──────────────────────────┐
+┌──────────────────────▼───────────────────────────┐
 │              FastAPI Backend                     │
 │                                                  │
 │  POST /workflow/run  ──►  Executor               │
@@ -48,7 +48,9 @@ Each node is fully configurable through a sidebar panel. Outputs wire directly i
 │                            │  classifier /    │  │
 │                            │  code / router / │  │
 │                            │  output          │  │
-└────────────────────────────┴─────────────────────┘
+│                            └──────────────────┘  │
+│                                                  │
+└──────────────────────────────────────────────────┘
 ```
 
 **Execution Engine:**
